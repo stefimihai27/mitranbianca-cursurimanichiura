@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Panou Admin - Bianca Mitran</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-box { max-width: 600px; margin: 40px auto; padding: 30px; background: rgba(255,255,255,0.7); border-radius: 20px; border: 1px solid var(--dusty-rose); }
+        input, textarea, select { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 8px; font-family: 'Lora', serif; }
+        .item-list { margin-top: 30px; text-align: left; }
+        .item-admin { display: flex; justify-content: space-between; background: white; padding: 10px; margin-bottom: 5px; border-radius: 5px; border-left: 4px solid var(--dusty-rose); }
+    </style>
+</head>
+<body>
+    <div class="admin-box">
+        <h2 class="gold-title" style="font-size: 2rem; margin-top: 0;">Postează conținut nou</h2>
+        <input type="text" id="nume" placeholder="Nume serviciu sau curs">
+        <input type="number" id="pret" placeholder="Preț (RON)">
+        <textarea id="descriere" placeholder="Descriere (ex: Durată, ce include...)" rows="3"></textarea>
+        <select id="categorie">
+            <option value="Servicii">Servicii Salon</option>
+            <option value="Cursuri">Cursuri Profesionale</option>
+        </select>
+        <button id="btnSalvare" class="btn-gold" style="width: 100%; cursor: pointer;">Publică pe Site</button>
+
+        <div class="item-list">
+            <h3>Management Conținut:</h3>
+            <div id="lista-admin"></div>
+        </div>
+    </div>
+
+    <script type="module" src="admin.js"></script>
+</body>
+</html>
